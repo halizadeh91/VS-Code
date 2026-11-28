@@ -1,0 +1,4 @@
+[submodule "Hassan/hassan"]
+	path = Hassan/hassan
+	url = https://github.com/halizadeh91/hassan.git
+	update = none
