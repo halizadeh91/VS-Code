@@ -4,12 +4,13 @@
 
 .slider-main {
   position: relative;
-  padding: 20px 0;
+  padding: 8px 0;
 }
 
 .items {
-  float: left;
-  overflow: hidden;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  min-width: 0;
 }
 
 .arrow {
@@ -30,7 +31,8 @@
 
 .arrow-main {
   position: absolute;
-  top: 45%;
+  top: 50%;
+  transform: translateY(-50%);
   width: 100%;
   z-index: 99;
 }
@@ -124,7 +126,8 @@ p {
 }
 
 .landing-inner-content {
-  background: #fff;
+  display: flex;
+  flex-wrap: nowrap;
 }
 
 
@@ -154,13 +157,15 @@ p {
 }
 
 .event {
-  padding: 20px;
+  padding: 4px clamp(4px, 0.7vw, 12px);
   border-radius: 10px;
   text-align: center;
 }
 
 
-img {
-  Height:50vw;
-  object-fit:cover; 
+.event img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
 }
