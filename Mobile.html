@@ -48,7 +48,7 @@
 <script>
     function sendHeight() {
         const height = document.documentElement.scrollHeight;
-        window.parent.postMessage(width, '*');
+        window.parent.postMessage(height, '*');
     }
 
     window.onload = sendHeight;
@@ -57,6 +57,7 @@
 
 
 <body>
+    <script src="event-feed.js"></script>
     <script src="mscript.js"></script>
     <div id="events-container"></div>
 </body>
